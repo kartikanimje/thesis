@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Near-field TPV multilayers"
+message: "If you use this code, please cite the associated paper and this repository."
+type: software
+authors:
+  - family-names: Nimje
+    given-names: Kartika N.
+version: 0.1.0
+date-released: 2026-05-01
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Nimje
+      given-names: Kartika N.
+    - family-names: Legendre
+      given-names: Julien
+    - family-names: Picardi
+      given-names: Michela F.
+    - family-names: Rodriguez
+      given-names: Alejandro W.
+    - family-names: Papadakis
+      given-names: Georgia T.
+  title: "The Critical Role of Substrates in Mitigating the Power-Efficiency Trade-Off in Near-Field Thermophotovoltaics"
+  journal: "ACS Applied Materials & Interfaces"
+  year: 2025
+  doi: "10.1021/acsami.5c17909"

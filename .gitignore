@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# MATLAB
+*.asv
+
+# Data and output files
+results/
+outputs/
+figures_generated/
+*.mat
+*.npy
+*.npz
+*.h5
+
+# Temporary files
+*.tmp
+*.log

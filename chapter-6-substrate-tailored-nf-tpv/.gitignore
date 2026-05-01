@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Outputs and large/generated files
+results/
+output/
+outputs/
+figures/
+plots/
+data/generated/
+*.mat
+*.csv
+*.npy
+*.npz
+*.pkl
+*.h5
+*.hdf5
+*.fig
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Logs
+*.log
